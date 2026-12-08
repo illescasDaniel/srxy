@@ -3,10 +3,12 @@
 Code at HEAD wins for current behaviour; notes win for why and history; newest current note wins; open `source` sessions for detail.
 
 ## Decisions
+- [jevmem removed](notes/jevmem-removed.md) 2026-11-26: hooks, MCP entries, tool references and skills are gone; memory-1 and docs-1 replace it.
+- [codenav-mcp pinned to ==1.0.2](notes/codenav-mcp-1-0-1-pinned.md) 2026-11-26: pinned in all agent configs; probes verified find, edit, verify and undo end to end.
 - [Windows installer: keep fat PySide bundle](notes/windows-fat-installer-decision.md) 2026-11-25: Windows keeps its fat .exe installer; no NSIS shell, no Authenticode signing for now.
 - [Docs: docs-1 layout](notes/docs-layout-docs-1.md) 2026-11-25: docs carry docs-1 frontmatter and docs/INDEX.md is generated from it.
 - [Project memory: memory-1 layout](notes/memory-layout-memory-1.md) 2026-11-25: NOW.md + MEMORY.md + one-fact notes replace the memory-bank files, which are archived.
-- [Docs: docs-1 layout](notes/docs-layout-docs-1.md) 2026-11-25: every doc has docs-1 frontmatter and docs/INDEX.md is generated from it.
+- [CLI Ctrl+C: exit 130, `Search cancelled.`](notes/cli-ctrl-c-exit-130.md) 2026-10-26: no traceback on interrupt; 114 CLI tests plus real SIGINT smoke pass.
 - [Qt fallback picker: `#` and literal `%20` paths](notes/qt-fallback-picker-reserved-characters.md) 2026-10-24: the fallback FolderListModel lists the wrong directory; accepted limitation, backend repair open.
 - [KDE Browse URL conversion](notes/kde-browse-url-conversion.md) 2026-10-24: The main Browse handler stripped the file:// prefix but retained escaping, so KDE's selected # directory became %23 in the search field and failed…
 - [Preserve explicit path traversal; canonicalize validated picker targets](notes/preserve-explicit-path-traversal.md) 2026-10-24: Startup anchors explicit relative input without collapsing its components; only exact . is simplified. The picker resolves an existing, accessible…

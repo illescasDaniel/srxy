@@ -1,16 +1,13 @@
 # Now
-Updated: 2026-11-25 (codenav test + jevmem removal)
+Updated: 2026-12-08 (memory clean-up to memory-1 limits)
 
 ## Doing
 v1.8.0 release scope on `feature/1.8.0`: native Windows/macOS review, then a normal release.
 
 ## Done recently
-- jevmem fully removed (hooks, MCP server entries, tool references, skills); memory-1/docs-1 migration stands. `codenav-mcp` pinned to 1.0.1 everywhere and end-to-end tested ([memory note](notes/codenav-mcp-1-0-1-pinned.md)).
-- Migrated project memory to memory-1 (`NOW.md`, `MEMORY.md`, `notes/`) and docs to docs-1 frontmatter plus a generated `docs/INDEX.md`; old memory files are archived under `memory/archive/` ([memory note](notes/memory-layout-memory-1.md), [docs note](notes/docs-layout-docs-1.md)).
-- CLI Ctrl+C returns 130 with `Search cancelled.` and no traceback; 114 CLI tests plus real SIGINT smoke pass.
-- KDE Browse passes the typed `QUrl` to the controller and decodes once; `#`, literal `%23`/`%20` and Unicode paths search correctly.
-- GUI startup search path, `--app-launch` intent and live-root ignore pickers landed; full four-bucket gates passed.
-- Ignore-editor padding/placeholder fix landed; independent grade PASS except native-platform visual QA.
+- Removed jevmem entirely (48d1633, [note](notes/jevmem-removed.md)); do not reintroduce its hooks or MCP entries.
+- Pinned `codenav-mcp==1.0.2` in all agent configs and probed it end to end ([note](notes/codenav-mcp-1-0-1-pinned.md)).
+- Migrated memory to memory-1 and docs to docs-1 ([memory](notes/memory-layout-memory-1.md)); old files are in `memory/archive/`.
 
 ## Next
 1. Review `feature/1.8.0` on native Windows and macOS: ignore-editor states and native folder-picker behavior.
@@ -19,5 +16,6 @@ v1.8.0 release scope on `feature/1.8.0`: native Windows/macOS review, then a nor
 4. Leave the Unlimited OCR draft PR #38 untouched; it is not a v1.8.0 requirement.
 
 ## Open questions / blocked
-- Qt 6.11.1 fallback picker lists the wrong directory for `#` / literal `%20`; limitation accepted for the startup-path patch, backend repair still open.
+- Two `(User)` lines in `memory/LATER.md` are older than 30 days (native Windows/macOS review; macOS installer check): keep or drop?
+- Qt 6.11.1 fallback picker lists the wrong directory for `#` / literal `%20`; limitation accepted, backend repair open ([note](notes/qt-fallback-picker-reserved-characters.md)).
 - Native Windows/macOS visual QA of the ignore editor and folder picker is still outstanding.
