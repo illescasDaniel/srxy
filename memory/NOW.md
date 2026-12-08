@@ -1,5 +1,5 @@
 # Now
-Updated: 2026-12-08 (memory clean-up to memory-1 limits)
+Updated: 2026-12-09 (memory clean-up to memory-1 limits)
 
 ## Doing
 v1.8.0 release scope on `feature/1.8.0`: native Windows/macOS review, then a normal release.
