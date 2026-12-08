@@ -16,6 +16,5 @@ v1.8.0 release scope on `feature/1.8.0`: native Windows/macOS review, then a nor
 4. Leave the Unlimited OCR draft PR #38 untouched; it is not a v1.8.0 requirement.
 
 ## Open questions / blocked
-- Two `(User)` lines in `memory/LATER.md` are older than 30 days (native Windows/macOS review; macOS installer check): keep or drop?
 - Qt 6.11.1 fallback picker lists the wrong directory for `#` / literal `%20`; limitation accepted, backend repair open ([note](notes/qt-fallback-picker-reserved-characters.md)).
 - Native Windows/macOS visual QA of the ignore editor and folder picker is still outstanding.
